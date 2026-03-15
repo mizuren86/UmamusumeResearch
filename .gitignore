@@ -1,0 +1,13 @@
+# 忽略資料夾
+node_modules/
+dist/
+
+# 忽略特定檔案
+.env
+my_password.txt
+
+# 忽略所有 .log 結尾的檔案
+*.log
+
+# 但不忽略特定的 .log 檔 (加感嘆號)
+!important.log
